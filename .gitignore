@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reportes generados localmente
+resultados_secop.xlsx
+*.xlsx
+
+# Bases de datos locales y variables de entorno (futuro App Token / caché)
+*.sqlite3
+*.db
+.env
+
+# Configuración local del editor
+.vscode/
